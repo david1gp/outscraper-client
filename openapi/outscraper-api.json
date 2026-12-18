@@ -218,10 +218,7 @@
             },
             "attributes": {
               "description": "List of business attributes to filter by.",
-              "example": [
-                "wheelchair_accessible",
-                "takes_reservations"
-              ],
+              "example": ["wheelchair_accessible", "takes_reservations"],
               "items": {
                 "type": "string"
               },
@@ -239,25 +236,16 @@
             },
             "business_statuses": {
               "description": "Business status filter.",
-              "example": [
-                "operational"
-              ],
+              "example": ["operational"],
               "items": {
-                "enum": [
-                  "operational",
-                  "closed_temporarily",
-                  "closed_permanently"
-                ],
+                "enum": ["operational", "closed_temporarily", "closed_permanently"],
                 "type": "string"
               },
               "type": "array"
             },
             "cities": {
               "description": "List of cities to filter businesses by.",
-              "example": [
-                "Los Angeles",
-                "New York"
-              ],
+              "example": ["Los Angeles", "New York"],
               "items": {
                 "type": "string"
               },
@@ -265,10 +253,7 @@
             },
             "counties": {
               "description": "List of counties/boroughs to filter businesses by.",
-              "example": [
-                "Kings County",
-                "Queens County"
-              ],
+              "example": ["Kings County", "Queens County"],
               "items": {
                 "type": "string"
               },
@@ -320,10 +305,7 @@
             },
             "ignore_types": {
               "description": "List of business categories to exclude from results.",
-              "example": [
-                "bar",
-                "night_club"
-              ],
+              "example": ["bar", "night_club"],
               "items": {
                 "type": "string"
               },
@@ -346,10 +328,7 @@
             },
             "os_ids": {
               "description": "List of Outscraper business IDs (os_id) to include.",
-              "example": [
-                "b3c1f2a0d9e84f0a6c3b9d2f4e7a1c90",
-                "9f1a2b3c4d5e6f708192a3b4c5d6e7f8"
-              ],
+              "example": ["b3c1f2a0d9e84f0a6c3b9d2f4e7a1c90", "9f1a2b3c4d5e6f708192a3b4c5d6e7f8"],
               "items": {
                 "type": "string"
               },
@@ -362,10 +341,7 @@
             },
             "postal_codes": {
               "description": "List of postal/ZIP codes to filter businesses by (full or partial).",
-              "example": [
-                "10001",
-                "90"
-              ],
+              "example": ["10001", "90"],
               "items": {
                 "type": "string"
               },
@@ -383,10 +359,7 @@
             },
             "states": {
               "description": "List of states or provinces to filter businesses by.",
-              "example": [
-                "CA",
-                "NY"
-              ],
+              "example": ["CA", "NY"],
               "items": {
                 "type": "string"
               },
@@ -394,10 +367,7 @@
             },
             "types": {
               "description": "List of business categories to include (e.g., 'restaurant', 'dentist', 'hotel').",
-              "example": [
-                "restaurant",
-                "cafe"
-              ],
+              "example": ["restaurant", "cafe"],
               "items": {
                 "type": "string"
               },
@@ -519,12 +489,7 @@
             "collectionFormat": "csv",
             "items": {
               "default": "xlsx",
-              "enum": [
-                "xlsx",
-                "csv",
-                "json",
-                "parquet"
-              ],
+              "enum": ["xlsx", "csv", "json", "parquet"],
               "type": "string"
             },
             "type": "array"
@@ -575,13 +540,7 @@
           "name": "tbs",
           "required": false,
           "schema": {
-            "enum": [
-              "h",
-              "d",
-              "w",
-              "m",
-              "y"
-            ],
+            "enum": ["h", "d", "w", "m", "y"],
             "type": "string"
           }
         },
@@ -654,11 +613,7 @@
         },
         "maps_filters": {
           "description": "Optional quick filters matching the Google Maps Scraper UI. Send repeated query parameters (e.g., `filters=only_with_website&filters=verified`), `filters[]` values, a comma-separated value (e.g., `filters=only_with_website,verified`), or a JSON array string. Filters are supported only when `language` is omitted or set to `en` (case-insensitive). `only_with_website` cannot be combined with `only_without_website`; `good_rating` cannot be combined with `bad_rating`.",
-          "example": [
-            "only_with_website",
-            "operational_only",
-            "verified"
-          ],
+          "example": ["only_with_website", "operational_only", "verified"],
           "explode": true,
           "in": "query",
           "name": "filters",
@@ -755,12 +710,7 @@
           "required": false,
           "schema": {
             "default": "most_relevant",
-            "enum": [
-              "most_relevant",
-              "newest",
-              "highest_rating",
-              "lowest_rating"
-            ],
+            "enum": ["most_relevant", "newest", "highest_rating", "lowest_rating"],
             "type": "string"
           }
         },
@@ -1178,12 +1128,7 @@
                 "asin": "B00G3XWLR8",
                 "availability": "In stock soon. Order it now.",
                 "bage": "",
-                "categories": [
-                  "Clothing, Shoes & Jewelry",
-                  "Women",
-                  "Watches",
-                  "Wrist Watches"
-                ],
+                "categories": ["Clothing, Shoes & Jewelry", "Women", "Watches", "Wrist Watches"],
                 "currency": null,
                 "description": "The Lacoste legend was born in 1933, when Rene Lacoste revolutionized men's fashion replacing the classical woven fabric, long-sleeved and starched shirts on the courts, by what has now become the classic LACOSTE polo shirt. More than 75 years after its creation, LACOSTE has become a lifestyle brand which allies elegance and comfort. The LACOSTE art of living expresses itself today through a large collection of apparel for women, men and children, footwear, fragrances, leather goods, eyewear, watches, belts, home textiles, and fashion jewelry. LACOSTE founds its success on the essential values of authenticity, performance, and elegance. The crocodile incarnates today the elegance of the champion, Rene Lacoste, as well as of his wife Simone Lacoste and their daughter Catherine Lacoste, both also champions, in everyday life as on the tennis courts and golf courses. The Crocodile's origins The true story of the \"Crocodile\" begins in 1923 after a bet that Rene Lacoste had with the Captain of the French Davis Cup Team, Allan H. Muhr, who promised him an alligator suitcase if he won an important game for the team. This episode was reported in an article in the Boston Evening Transcript, where his nickname of the Crocodile came to life for the first time. The American public grew fond of this nickname which highlighted the tenacity he displayed on the tennis courts, never giving up his prey. His friend Robert George drew him a crocodile which was embroidered on the blazer he wore on the courts. The Legend was born.",
                 "details": {
@@ -1561,9 +1506,7 @@
                 "discount": "(25% off)",
                 "image_alt": "Personalized leather tote bag",
                 "image_url": "https://i.etsystatic.com/12345678/r/il/abcdef/1234567890/il_340x270.1234567890_abcd.jpg",
-                "images": [
-                  "https://i.etsystatic.com/12345678/r/il/abcdef/1234567890/il_fullxfull.1234567890_abcd.jpg"
-                ],
+                "images": ["https://i.etsystatic.com/12345678/r/il/abcdef/1234567890/il_fullxfull.1234567890_abcd.jpg"],
                 "max_price": "89.00",
                 "min_price": "89.00",
                 "original_price": "USD 119.00",
@@ -1622,11 +1565,7 @@
               "rating": 5,
               "reviews": 6,
               "site": "https://outscraper.com/",
-              "types": [
-                "App page",
-                "Website",
-                "Business Service"
-              ]
+              "types": ["App page", "Website", "Business Service"]
             }
           ],
           "id": "your-request-id",
@@ -2018,9 +1957,7 @@
                 "query": "restaurants, Manhattan, NY, USA",
                 "range": "$$$",
                 "rating": 4.4,
-                "reservation_links": [
-                  "https://www.sevenrooms.com/reservations/scarpettanyc/"
-                ],
+                "reservation_links": ["https://www.sevenrooms.com/reservations/scarpettanyc/"],
                 "reviews": 1734,
                 "reviews_id": "8796615293954434483",
                 "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJt8W7n79ZwokRsyXs3QDbE3o&q=restaurants,+Manhattan,+NY,+USA&authuser=0&hl=en&gl=US",
@@ -2406,9 +2343,7 @@
           "status": "Success"
         },
         "google_places_by_domain": {
-          "data": [
-            {}
-          ],
+          "data": [{}],
           "id": "your-request-id",
           "status": "Success"
         },
@@ -2839,9 +2774,7 @@
             {
               "contacts": [
                 {
-                  "categories": [
-                    "technical"
-                  ],
+                  "categories": ["technical"],
                   "emails": [
                     {
                       "source": "linkedin",
@@ -2881,10 +2814,7 @@
                 "country": "US",
                 "employees": "<25",
                 "founded": "2018",
-                "industry": [
-                  "Custom Software & IT Services",
-                  "Business Services"
-                ],
+                "industry": ["Custom Software & IT Services", "Business Services"],
                 "name": "Outscraper",
                 "postal_code": "19709",
                 "sales": "< $5M",
@@ -3122,9 +3052,7 @@
           "status": "Success"
         },
         "tripadvisor_search": {
-          "data": [
-            {}
-          ],
+          "data": [{}],
           "id": "your-request-id",
           "status": "Success"
         },
@@ -3132,9 +3060,7 @@
           "data": [
             {
               "address": "Delaware state",
-              "categories": [
-                "Database Management Company"
-              ],
+              "categories": ["Database Management Company"],
               "city": "Middletown",
               "claimed": true,
               "closed": false,
@@ -3206,17 +3132,9 @@
           "data": [
             [
               {
-                "amenities": [
-                  "Wheelchair accessible",
-                  "Serves alcohol",
-                  "Takes reservations"
-                ],
+                "amenities": ["Wheelchair accessible", "Serves alcohol", "Takes reservations"],
                 "business_link": "https://www.yellowpages.com/new-york-ny/mip/todaro-brothers-5642814?lid=1001105931107",
-                "categories": [
-                  "Restaurants",
-                  "Italian Restaurants",
-                  "Caterers"
-                ],
+                "categories": ["Restaurants", "Italian Restaurants", "Caterers"],
                 "locality": "New York, NY 10016",
                 "name": "Todaro Brothers",
                 "phone": "+1 212 532-0633",
@@ -3231,18 +3149,9 @@
                 "years_with_yp": null
               },
               {
-                "amenities": [
-                  "Wheelchair accessible",
-                  "Good for groups",
-                  "Serves alcohol",
-                  "Takes reservations"
-                ],
+                "amenities": ["Wheelchair accessible", "Good for groups", "Serves alcohol", "Takes reservations"],
                 "business_link": "https://www.yellowpages.com/new-york-ny/mip/sevens-turkish-grill-460080517?lid=1000439722148",
-                "categories": [
-                  "Restaurants",
-                  "Mediterranean Restaurants",
-                  "Caterers"
-                ],
+                "categories": ["Restaurants", "Mediterranean Restaurants", "Caterers"],
                 "locality": "New York, NY 10023",
                 "name": "Seven's Turkish Grill",
                 "phone": "+1 212 724-4700",
@@ -3259,11 +3168,7 @@
               {
                 "amenities": [],
                 "business_link": "https://www.yellowpages.com/new-york-ny/mip/mr-ks-407372?lid=1001117669298",
-                "categories": [
-                  "Restaurants",
-                  "Chinese Restaurants",
-                  "Banquet Halls & Reception Facilities"
-                ],
+                "categories": ["Restaurants", "Chinese Restaurants", "Banquet Halls & Reception Facilities"],
                 "locality": "New York, NY 10022",
                 "name": "Mr. K's",
                 "phone": "+1 212 583-1668",
@@ -3310,85 +3215,53 @@
               {
                 "biz_id": "HHtpR0RslupSQ99GIIwW5A",
                 "business_url": "https://www.yelp.com/biz/marufuku-ramen-san-francisco-5?osq=Restaurants",
-                "categories": [
-                  "Ramen"
-                ],
+                "categories": ["Ramen"],
                 "formatted_dddress": "",
                 "name": "Marufuku Ramen",
-                "neighborhoods": [
-                  "Lower Pacific Heights"
-                ],
+                "neighborhoods": ["Lower Pacific Heights"],
                 "phone": "(415) 872-9786",
                 "photo": "https://s3-media0.fl.yelpcdn.com/bphoto/ouK2VmW0SrI70jsJpTxJhw/348s.jpg",
                 "price_range": "$$",
                 "query": "https://www.yelp.com/search?find_desc=Restaurants&find_loc=San+Francisco%2C+CA",
                 "rating": 4.4,
                 "reviews": 4109,
-                "services": [
-                  "Outdoor seating",
-                  "Delivery",
-                  "Takeout"
-                ],
+                "services": ["Outdoor seating", "Delivery", "Takeout"],
                 "snippet": "Long long overdue review, but I loved this place. The line was literally booty, so me and my friends went half an hour before opening, and sat by a nearby…",
-                "tags": [
-                  "Waitlist is closed"
-                ]
+                "tags": ["Waitlist is closed"]
               },
               {
                 "biz_id": "8VurRDEj1RpimenhgTmyFQ",
                 "business_url": "https://www.yelp.com/biz/kaiy%C5%8D-rooftop-san-francisco-5?osq=Restaurants",
-                "categories": [
-                  "Peruvian",
-                  "Cocktail Bars",
-                  "Sushi Bars"
-                ],
+                "categories": ["Peruvian", "Cocktail Bars", "Sushi Bars"],
                 "formatted_dddress": "",
                 "name": "KAIYŌ Rooftop",
-                "neighborhoods": [
-                  "South Beach"
-                ],
+                "neighborhoods": ["South Beach"],
                 "phone": "",
                 "photo": "https://s3-media0.fl.yelpcdn.com/bphoto/IpnkGDpsm94wGzTAdFekPg/348s.jpg",
                 "price_range": "",
                 "query": "https://www.yelp.com/search?find_desc=Restaurants&find_loc=San+Francisco%2C+CA",
                 "rating": 3.8,
                 "reviews": 334,
-                "services": [
-                  "Outdoor seating",
-                  "Delivery",
-                  "Takeout"
-                ],
+                "services": ["Outdoor seating", "Delivery", "Takeout"],
                 "snippet": null,
                 "tags": []
               },
               {
                 "biz_id": "J7_-faNq_Ag9qTOlDn81Pw",
                 "business_url": "https://www.yelp.com/biz/starbelly-san-francisco?osq=Restaurants",
-                "categories": [
-                  "Comfort Food",
-                  "Cocktail Bars",
-                  "Wine Bars"
-                ],
+                "categories": ["Comfort Food", "Cocktail Bars", "Wine Bars"],
                 "formatted_dddress": "",
                 "name": "Starbelly",
-                "neighborhoods": [
-                  "Castro"
-                ],
+                "neighborhoods": ["Castro"],
                 "phone": "(415) 252-7500",
                 "photo": "https://s3-media0.fl.yelpcdn.com/bphoto/G1SweY3VbKx_BqAws9RytA/348s.jpg",
                 "price_range": "$$",
                 "query": "https://www.yelp.com/search?find_desc=Restaurants&find_loc=San+Francisco%2C+CA",
                 "rating": 3.8,
                 "reviews": 2112,
-                "services": [
-                  "Outdoor seating",
-                  "Delivery",
-                  "Takeout"
-                ],
+                "services": ["Outdoor seating", "Delivery", "Takeout"],
                 "snippet": "Starbelly has been one of my go to comfort restaurants since I moved to this city. The menu is always fresh and new but the atmosphere and service always makes…",
-                "tags": [
-                  "Live wait time: 0 mins"
-                ]
+                "tags": ["Live wait time: 0 mins"]
               }
             ]
           ],
@@ -3423,14 +3296,9 @@
                 "owner_replies": [],
                 "query": "eggcellent-waffles-san-francisco",
                 "review_id": "xpQACYnoK7WmRSiR-6ObEw",
-                "review_photos": [
-                  "https://s3-media0.fl.yelpcdn.com/bphoto/LGs0xZDWYS7sWlNV21r66g/300s.jpg"
-                ],
+                "review_photos": ["https://s3-media0.fl.yelpcdn.com/bphoto/LGs0xZDWYS7sWlNV21r66g/300s.jpg"],
                 "review_rating": 3,
-                "review_tags": [
-                  "1 photo",
-                  "1 check-in"
-                ],
+                "review_tags": ["1 photo", "1 check-in"],
                 "review_text": "First time here. I am really excited by the idea of a waffle as the bread to a sandwich. My desire was for a savory breakfast to go. Nothing really struck me as that so I ordered the All Day sandwich. Pork, avacdo, cheese: great. Ranch dressing, yuck! <br>Great portion and there location is just down from the top of Knob Hill. (Nice park to sit in while eating.)<br>I see coming back again for a sweet waffle and there are several waffle flavors I&#39;d like to try. However for the savory selections, I will be more selective. Maybe even building my own sandwich, which is an option."
               }
             ]
@@ -3626,10 +3494,7 @@
                     {
                       "company_description": "Apple designs consumer electronics, software, and online services.",
                       "company_name": "Apple",
-                      "people": [
-                        "Tim Cook",
-                        "John Ternus"
-                      ],
+                      "people": ["Tim Cook", "John Ternus"],
                       "query": "https://www.apple.com/"
                     }
                   ],
@@ -3656,9 +3521,7 @@
           }
         },
         "summary": "Universal AI-Powered Scraper",
-        "tags": [
-          "Other Services"
-        ],
+        "tags": ["Other Services"],
         "x-codeSamples": [
           {
             "lang": "cURL (prompt)",
@@ -3698,11 +3561,7 @@
             "required": false,
             "schema": {
               "default": "MOST_RECENT",
-              "enum": [
-                "MOST_RECENT",
-                "RATING_DESC",
-                "RATING_ASC"
-              ],
+              "enum": ["MOST_RECENT", "RATING_DESC", "RATING_ASC"],
               "type": "string"
             }
           },
@@ -3752,10 +3611,7 @@
           }
         },
         "summary": "Airbnb Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -3829,9 +3685,7 @@
           }
         },
         "summary": "Airbnb Search",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -3930,10 +3784,7 @@
           }
         },
         "summary": "Amazon Products",
-        "tags": [
-          "Amazon",
-          "Products & Listings"
-        ],
+        "tags": ["Amazon", "Products & Listings"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -4023,10 +3874,7 @@
           }
         },
         "summary": "Amazon Reviews",
-        "tags": [
-          "Amazon",
-          "Reviews & Comments"
-        ],
+        "tags": ["Amazon", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -4070,10 +3918,7 @@
             "required": false,
             "schema": {
               "default": "mosthelpful",
-              "enum": [
-                "mosthelpful",
-                "mostrecent"
-              ],
+              "enum": ["mosthelpful", "mostrecent"],
               "type": "string"
             }
           },
@@ -4123,10 +3968,7 @@
           }
         },
         "summary": "AppStore Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -4200,10 +4042,7 @@
           }
         },
         "summary": "Bing Maps Scraper",
-        "tags": [
-          "Others",
-          "Businesses & POI"
-        ],
+        "tags": ["Others", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -4274,9 +4113,7 @@
           }
         },
         "summary": "Booking Prices",
-        "tags": [
-          "Booking"
-        ],
+        "tags": ["Booking"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -4319,12 +4156,7 @@
             "required": false,
             "schema": {
               "default": "",
-              "enum": [
-                "f_recent_desc",
-                "f_recent_asc",
-                "f_score_desc",
-                "f_score_asc"
-              ],
+              "enum": ["f_recent_desc", "f_recent_asc", "f_score_desc", "f_score_asc"],
               "type": "string"
             }
           },
@@ -4380,10 +4212,7 @@
           }
         },
         "summary": "Booking Reviews",
-        "tags": [
-          "Booking",
-          "Reviews & Comments"
-        ],
+        "tags": ["Booking", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -4459,10 +4288,7 @@
           }
         },
         "summary": "Booking Search",
-        "tags": [
-          "Booking",
-          "Businesses & POI"
-        ],
+        "tags": ["Booking", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -4492,23 +4318,13 @@
                     }
                   },
                   "filters": {
-                    "business_statuses": [
-                      "operational"
-                    ],
-                    "cities": [
-                      "New York",
-                      "Buffalo"
-                    ],
+                    "business_statuses": ["operational"],
+                    "cities": ["New York", "Buffalo"],
                     "country_code": "US",
                     "email_and_phone": "with_phone",
                     "has_website": true,
-                    "states": [
-                      "NY"
-                    ],
-                    "types": [
-                      "restaurant",
-                      "cafe"
-                    ]
+                    "states": ["NY"],
+                    "types": ["restaurant", "cafe"]
                   },
                   "include_total": false,
                   "limit": 10
@@ -4556,13 +4372,7 @@
                   },
                   "fields": {
                     "description": "List of fields to include in the response. If not specified, all fields will be returned.",
-                    "example": [
-                      "name",
-                      "address",
-                      "website",
-                      "phone",
-                      "rating"
-                    ],
+                    "example": ["name", "address", "website", "phone", "rating"],
                     "items": {
                       "type": "string"
                     },
@@ -4616,10 +4426,7 @@
           }
         },
         "summary": "List Business Records",
-        "tags": [
-          "Businesses & POI",
-          "Business Data API"
-        ],
+        "tags": ["Businesses & POI", "Business Data API"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -4665,10 +4472,7 @@
           }
         },
         "summary": "Find Similar Businesses",
-        "tags": [
-          "Businesses & POI",
-          "Business Data API"
-        ],
+        "tags": ["Businesses & POI", "Business Data API"],
         "x-codeSamples": []
       }
     },
@@ -4718,10 +4522,7 @@
           }
         },
         "summary": "Get Business Details",
-        "tags": [
-          "Businesses & POI",
-          "Business Data API"
-        ],
+        "tags": ["Businesses & POI", "Business Data API"],
         "x-codeSamples": []
       }
     },
@@ -4752,12 +4553,7 @@
             "required": false,
             "schema": {
               "default": "HIGHEST_COMPLETENESS_SCORE",
-              "enum": [
-                "HIGHEST_COMPLETENESS_SCORE",
-                "MOST_RECENT",
-                "HIGHEST_RATING",
-                "LOWEST_RATING"
-              ],
+              "enum": ["HIGHEST_COMPLETENESS_SCORE", "MOST_RECENT", "HIGHEST_RATING", "LOWEST_RATING"],
               "type": "string"
             }
           },
@@ -4813,10 +4609,7 @@
           }
         },
         "summary": "Capterra Reviews",
-        "tags": [
-          "Capterra",
-          "Reviews & Comments"
-        ],
+        "tags": ["Capterra", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -4917,9 +4710,7 @@
           }
         },
         "summary": "Company Insights",
-        "tags": [
-          "Other Services"
-        ],
+        "tags": ["Other Services"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5002,9 +4793,7 @@
           }
         },
         "summary": "Company Website Finder",
-        "tags": [
-          "Domain Related"
-        ],
+        "tags": ["Domain Related"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5099,9 +4888,7 @@
           }
         },
         "summary": "Deliveroo",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5141,12 +4928,7 @@
             "required": false,
             "schema": {
               "default": "highest_rated",
-              "enum": [
-                "highest_rated",
-                "lowest_rated",
-                "newest",
-                "oldest"
-              ],
+              "enum": ["highest_rated", "lowest_rated", "newest", "oldest"],
               "type": "string"
             }
           },
@@ -5200,9 +4982,7 @@
           }
         },
         "summary": "Deliveroo Reviews",
-        "tags": [
-          "Reviews & Comments"
-        ],
+        "tags": ["Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5268,9 +5048,7 @@
           }
         },
         "summary": "Disposable Email Checker",
-        "tags": [
-          "Email Related"
-        ],
+        "tags": ["Email Related"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5339,9 +5117,7 @@
           }
         },
         "summary": "Email Address Verifier",
-        "tags": [
-          "Email Related"
-        ],
+        "tags": ["Email Related"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5417,9 +5193,7 @@
           }
         },
         "summary": "Emails & Contacts",
-        "tags": [
-          "Email Related"
-        ],
+        "tags": ["Email Related"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5514,9 +5288,7 @@
           }
         },
         "summary": "Email Addresses Finder",
-        "tags": [
-          "Email Related"
-        ],
+        "tags": ["Email Related"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5592,10 +5364,7 @@
           }
         },
         "summary": "Etsy Products",
-        "tags": [
-          "Etsy",
-          "Products & Listings"
-        ],
+        "tags": ["Etsy", "Products & Listings"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5635,12 +5404,7 @@
             "required": false,
             "schema": {
               "default": "Relevancy",
-              "enum": [
-                "Relevancy",
-                "Recency",
-                "Highest",
-                "Lowest"
-              ],
+              "enum": ["Relevancy", "Recency", "Highest", "Lowest"],
               "type": "string"
             }
           },
@@ -5690,10 +5454,7 @@
           }
         },
         "summary": "Etsy Reviews",
-        "tags": [
-          "Etsy",
-          "Reviews & Comments"
-        ],
+        "tags": ["Etsy", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5788,10 +5549,7 @@
           }
         },
         "summary": "Expedia Reviews",
-        "tags": [
-          "Expedia",
-          "Reviews & Comments"
-        ],
+        "tags": ["Expedia", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5867,10 +5625,7 @@
           }
         },
         "summary": "Expedia Search",
-        "tags": [
-          "Expedia",
-          "Businesses & POI"
-        ],
+        "tags": ["Expedia", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -5910,13 +5665,7 @@
             "required": false,
             "schema": {
               "default": "g2_default",
-              "enum": [
-                "g2_default",
-                "most_recent",
-                "most_helpful",
-                "highest_rated",
-                "lowest_rated"
-              ],
+              "enum": ["g2_default", "most_recent", "most_helpful", "highest_rated", "lowest_rated"],
               "type": "string"
             }
           },
@@ -5966,10 +5715,7 @@
           }
         },
         "summary": "G2 Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -6058,9 +5804,7 @@
           }
         },
         "summary": "Geocoding",
-        "tags": [
-          "Other Services"
-        ],
+        "tags": ["Other Services"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -6096,13 +5840,7 @@
             "required": false,
             "schema": {
               "default": "recommended",
-              "enum": [
-                "recommended",
-                "most_recent",
-                "least_recent",
-                "highest_rated",
-                "lowest_rated"
-              ],
+              "enum": ["recommended", "most_recent", "least_recent", "highest_rated", "lowest_rated"],
               "type": "string"
             }
           },
@@ -6145,10 +5883,7 @@
           }
         },
         "summary": "GetApp Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -6188,10 +5923,7 @@
             "required": false,
             "schema": {
               "default": "DATE",
-              "enum": [
-                "DATE",
-                "RELEVANCE"
-              ],
+              "enum": ["DATE", "RELEVANCE"],
               "type": "string"
             }
           },
@@ -6241,10 +5973,7 @@
           }
         },
         "summary": "Glassdoor Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -6316,9 +6045,7 @@
           }
         },
         "summary": "Google Maps Autocomplete",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -6395,14 +6122,7 @@
             "required": false,
             "schema": {
               "default": "best",
-              "enum": [
-                "best",
-                "car",
-                "transit",
-                "walk",
-                "bike",
-                "flight"
-              ],
+              "enum": ["best", "car", "transit", "walk", "bike", "flight"],
               "type": "string"
             }
           },
@@ -6453,9 +6173,7 @@
           }
         },
         "summary": "Google Directions",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -6562,9 +6280,7 @@
           }
         },
         "summary": "Google Directory Places (beta)",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -6604,12 +6320,7 @@
             "required": false,
             "schema": {
               "default": "all",
-              "enum": [
-                "all",
-                "latest",
-                "menu",
-                "by_owner"
-              ],
+              "enum": ["all", "latest", "menu", "by_owner"],
               "type": "string"
             }
           },
@@ -6663,9 +6374,7 @@
           }
         },
         "summary": "Google Maps Photos",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -6723,9 +6432,7 @@
             "required": false,
             "schema": {
               "default": null,
-              "enum": [
-                "google"
-              ],
+              "enum": ["google"],
               "type": "string"
             }
           },
@@ -6779,10 +6486,7 @@
           }
         },
         "summary": "Google Maps Reviews",
-        "tags": [
-          "Google",
-          "Reviews & Comments"
-        ],
+        "tags": ["Google", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -6906,10 +6610,7 @@
           }
         },
         "summary": "Google Places",
-        "tags": [
-          "Google",
-          "Businesses & POI"
-        ],
+        "tags": ["Google", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7031,10 +6732,7 @@
           }
         },
         "summary": "Google Places (bigger payload capabilities)",
-        "tags": [
-          "Google",
-          "Businesses & POI"
-        ],
+        "tags": ["Google", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7125,9 +6823,7 @@
           }
         },
         "summary": "Place Autocomplete",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7209,10 +6905,7 @@
           }
         },
         "summary": "Google Places by Domain",
-        "tags": [
-          "Google",
-          "Businesses & POI"
-        ],
+        "tags": ["Google", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7252,11 +6945,7 @@
             "required": false,
             "schema": {
               "default": "most_relevant",
-              "enum": [
-                "most_relevant",
-                "newest",
-                "rating"
-              ],
+              "enum": ["most_relevant", "newest", "rating"],
               "type": "string"
             }
           },
@@ -7318,10 +7007,7 @@
           }
         },
         "summary": "Google Play Reviews",
-        "tags": [
-          "Google",
-          "Reviews & Comments"
-        ],
+        "tags": ["Google", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7412,9 +7098,7 @@
           }
         },
         "summary": "Google Search",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7502,9 +7186,7 @@
           }
         },
         "summary": "Google Search Autocomplete",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7572,9 +7254,7 @@
           }
         },
         "summary": "Google Search Careers",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7652,9 +7332,7 @@
           }
         },
         "summary": "Google Search Events",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7752,9 +7430,7 @@
           }
         },
         "summary": "Google Search Flights",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7832,9 +7508,7 @@
           }
         },
         "summary": "Google Search Images",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7902,9 +7576,7 @@
           }
         },
         "summary": "Google Search Jobs",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -7985,9 +7657,7 @@
           }
         },
         "summary": "Google Search News",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8065,9 +7735,7 @@
           }
         },
         "summary": "Google Search Shopping",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8145,9 +7813,7 @@
           }
         },
         "summary": "Google Search Videos",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8235,10 +7901,7 @@
           }
         },
         "summary": "Google Shopping Reviews",
-        "tags": [
-          "Google",
-          "Reviews & Comments"
-        ],
+        "tags": ["Google", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8296,12 +7959,7 @@
             "required": false,
             "schema": {
               "default": "CITY",
-              "enum": [
-                "CITY",
-                "COUNTRY",
-                "DMA",
-                "REGION"
-              ],
+              "enum": ["CITY", "COUNTRY", "DMA", "REGION"],
               "type": "string"
             }
           },
@@ -8347,9 +8005,7 @@
           }
         },
         "summary": "Google Trends",
-        "tags": [
-          "Google"
-        ],
+        "tags": ["Google"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8425,10 +8081,7 @@
           }
         },
         "summary": "Hotels.com Search",
-        "tags": [
-          "Others",
-          "Businesses & POI"
-        ],
+        "tags": ["Others", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8468,10 +8121,7 @@
             "required": false,
             "schema": {
               "default": "",
-              "enum": [
-                "helpfulness",
-                "rating_desc"
-              ],
+              "enum": ["helpfulness", "rating_desc"],
               "type": "string"
             }
           },
@@ -8521,10 +8171,7 @@
           }
         },
         "summary": "Indeed Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8606,9 +8253,7 @@
           }
         },
         "summary": "Indeed Job Search",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8652,9 +8297,7 @@
           }
         },
         "summary": "Get Invoices",
-        "tags": [
-          "Platform & Dashboard"
-        ],
+        "tags": ["Platform & Dashboard"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8738,9 +8381,7 @@
           }
         },
         "summary": "Leads & Contacts",
-        "tags": [
-          "Email Related"
-        ],
+        "tags": ["Email Related"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8830,9 +8471,7 @@
           }
         },
         "summary": "Linkedin Companies",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8901,9 +8540,7 @@
           }
         },
         "summary": "Linkedin Posts",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -8969,9 +8606,7 @@
           }
         },
         "summary": "Linkedin Profiles",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9010,9 +8645,7 @@
           }
         },
         "summary": "Get Country Locations",
-        "tags": [
-          "Platform & Dashboard"
-        ],
+        "tags": ["Platform & Dashboard"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9098,10 +8731,7 @@
           }
         },
         "summary": "Google Places (deprecated)",
-        "tags": [
-          "Google",
-          "Businesses & POI"
-        ],
+        "tags": ["Google", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9182,9 +8812,7 @@
           }
         },
         "summary": "Phone Numbers Enricher",
-        "tags": [
-          "Phone Related"
-        ],
+        "tags": ["Phone Related"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9283,10 +8911,7 @@
           }
         },
         "summary": "Phone Owners",
-        "tags": [
-          "Phone Related",
-          "Others"
-        ],
+        "tags": ["Phone Related", "Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9325,12 +8950,7 @@
             "required": false,
             "schema": {
               "default": "BEST",
-              "enum": [
-                "BEST",
-                "LATEST",
-                "FAVORABLE",
-                "CRITICAL"
-              ],
+              "enum": ["BEST", "LATEST", "FAVORABLE", "CRITICAL"],
               "type": "string"
             }
           },
@@ -9386,10 +9006,7 @@
           }
         },
         "summary": "Product Hunt Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9466,9 +9083,7 @@
           }
         },
         "summary": "Get Balance",
-        "tags": [
-          "Platform & Dashboard"
-        ],
+        "tags": ["Platform & Dashboard"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9501,14 +9116,7 @@
             "required": false,
             "schema": {
               "default": "best",
-              "enum": [
-                "best",
-                "top",
-                "new",
-                "controversial",
-                "old",
-                "qa"
-              ],
+              "enum": ["best", "top", "new", "controversial", "old", "qa"],
               "type": "string"
             }
           },
@@ -9555,10 +9163,7 @@
           }
         },
         "summary": "Reddit Comments",
-        "tags": [
-          "Reviews & Comments",
-          "Others"
-        ],
+        "tags": ["Reviews & Comments", "Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9582,10 +9187,7 @@
             "required": false,
             "schema": {
               "default": "running",
-              "enum": [
-                "running",
-                "finished"
-              ],
+              "enum": ["running", "finished"],
               "type": "string"
             }
           },
@@ -9630,9 +9232,7 @@
           }
         },
         "summary": "Requests History",
-        "tags": [
-          "Requests"
-        ],
+        "tags": ["Requests"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9677,9 +9277,7 @@
           }
         },
         "summary": "Terminate Request",
-        "tags": [
-          "Requests"
-        ],
+        "tags": ["Requests"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9736,9 +9334,7 @@
           }
         },
         "summary": "Request Results",
-        "tags": [
-          "Requests"
-        ],
+        "tags": ["Requests"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9843,9 +9439,7 @@
           }
         },
         "summary": "Reverse Geocoding",
-        "tags": [
-          "Other Services"
-        ],
+        "tags": ["Other Services"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -9887,12 +9481,7 @@
             "required": false,
             "schema": {
               "default": "webp",
-              "enum": [
-                "webp",
-                "png",
-                "jpeg",
-                "pdf"
-              ],
+              "enum": ["webp", "png", "jpeg", "pdf"],
               "type": "string"
             }
           },
@@ -9976,9 +9565,7 @@
           }
         },
         "summary": "Webpage Screenshotter",
-        "tags": [
-          "Other Services"
-        ],
+        "tags": ["Other Services"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10018,11 +9605,7 @@
             "required": false,
             "schema": {
               "default": 0,
-              "enum": [
-                0,
-                1,
-                3
-              ],
+              "enum": [0, 1, 3],
               "type": "integer"
             }
           },
@@ -10069,10 +9652,7 @@
           }
         },
         "summary": "Shopee Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10167,9 +9747,7 @@
           }
         },
         "summary": "SimilarWeb Scraper",
-        "tags": [
-          "Domain Related"
-        ],
+        "tags": ["Domain Related"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10226,9 +9804,7 @@
           }
         },
         "summary": "Get Services Status",
-        "tags": [
-          "Platform & Dashboard"
-        ],
+        "tags": ["Platform & Dashboard"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10264,12 +9840,7 @@
             "required": false,
             "schema": {
               "default": "most_recent",
-              "enum": [
-                "most_recent",
-                "highest_rating",
-                "lowest_rating",
-                "helpfulness_desc"
-              ],
+              "enum": ["most_recent", "highest_rating", "lowest_rating", "helpfulness_desc"],
               "type": "string"
             }
           },
@@ -10319,10 +9890,7 @@
           }
         },
         "summary": "Target Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10379,10 +9947,7 @@
                       "created": "2022-02-08T20:49:06.879078",
                       "id": "YOUR_TASK_ID",
                       "metadata": {
-                        "queries": [
-                          "bars ny usa",
-                          "restaurants ny usa"
-                        ],
+                        "queries": ["bars ny usa", "restaurants ny usa"],
                         "service_name": "google_maps_service_v2"
                       },
                       "queue_task_id": "2b9aa187-281a-4d4e-a4c6-fbe941aaac34",
@@ -10412,9 +9977,7 @@
           }
         },
         "summary": "Get Tasks",
-        "tags": [
-          "Platform & Dashboard"
-        ],
+        "tags": ["Platform & Dashboard"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10434,26 +9997,18 @@
                     "isCustomLocations": false,
                     "isCustomQueries": false
                   },
-                  "categories": [
-                    "restaurant",
-                    "dentist"
-                  ],
+                  "categories": ["restaurant", "dentist"],
                   "dropDuplicates": true,
                   "dropEmailDuplicates": false,
                   "enrich": false,
                   "enrichLocations": true,
-                  "enrichments": [
-                    "domains_service",
-                    "company_insights_service"
-                  ],
+                  "enrichments": ["domains_service", "company_insights_service"],
                   "exactMatch": false,
                   "filters": [],
                   "ignoreWithoutEmails": false,
                   "language": "en",
                   "limit": 0,
-                  "locations": [
-                    "SE>Stockholm"
-                  ],
+                  "locations": ["SE>Stockholm"],
                   "organizationsPerQueryLimit": 500,
                   "queries": [],
                   "region": "SE",
@@ -10462,9 +10017,7 @@
                     "output_columns": [],
                     "output_extension": "xlsx"
                   },
-                  "tags": [
-                    "restaurant +1"
-                  ],
+                  "tags": ["restaurant +1"],
                   "useZipCodes": true
                 },
                 "properties": {
@@ -10517,9 +10070,7 @@
           }
         },
         "summary": "Create Task",
-        "tags": [
-          "Platform & Dashboard"
-        ]
+        "tags": ["Platform & Dashboard"]
       }
     },
     "/tasks-validate": {
@@ -10535,26 +10086,18 @@
                     "isCustomLocations": false,
                     "isCustomQueries": false
                   },
-                  "categories": [
-                    "restaurant",
-                    "dentist"
-                  ],
+                  "categories": ["restaurant", "dentist"],
                   "dropDuplicates": true,
                   "dropEmailDuplicates": false,
                   "enrich": false,
                   "enrichLocations": true,
-                  "enrichments": [
-                    "domains_service",
-                    "company_insights_service"
-                  ],
+                  "enrichments": ["domains_service", "company_insights_service"],
                   "exactMatch": false,
                   "filters": [],
                   "ignoreWithoutEmails": false,
                   "language": "en",
                   "limit": 0,
-                  "locations": [
-                    "SE>Stockholm"
-                  ],
+                  "locations": ["SE>Stockholm"],
                   "organizationsPerQueryLimit": 500,
                   "queries": [],
                   "region": "SE",
@@ -10563,9 +10106,7 @@
                     "output_columns": [],
                     "output_extension": "xlsx"
                   },
-                  "tags": [
-                    "restaurant +1"
-                  ],
+                  "tags": ["restaurant +1"],
                   "useZipCodes": true
                 },
                 "properties": {
@@ -10616,9 +10157,7 @@
           }
         },
         "summary": "Validate Task",
-        "tags": [
-          "Platform & Dashboard"
-        ]
+        "tags": ["Platform & Dashboard"]
       }
     },
     "/tasks/{taskId}": {
@@ -10649,9 +10188,7 @@
           }
         },
         "summary": "Terminate Task",
-        "tags": [
-          "Platform & Dashboard"
-        ],
+        "tags": ["Platform & Dashboard"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10680,10 +10217,7 @@
                   "created": "2022-02-08T20:49:06.879078",
                   "id": "YOUR_TASK_ID",
                   "metadata": {
-                    "queries": [
-                      "bars ny usa",
-                      "restaurants ny usa"
-                    ],
+                    "queries": ["bars ny usa", "restaurants ny usa"],
                     "service_name": "google_maps_service_v2"
                   },
                   "queue_task_id": "2b9aa187-281a-4d4e-a4c6-fbe941aaac34",
@@ -10711,9 +10245,7 @@
           }
         },
         "summary": "Get Task",
-        "tags": [
-          "Platform & Dashboard"
-        ],
+        "tags": ["Platform & Dashboard"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10748,9 +10280,7 @@
           }
         },
         "summary": "Restart Task",
-        "tags": [
-          "Platform & Dashboard"
-        ],
+        "tags": ["Platform & Dashboard"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10832,10 +10362,7 @@
           }
         },
         "summary": "TikTok Comments",
-        "tags": [
-          "TikTok",
-          "Reviews & Comments"
-        ],
+        "tags": ["TikTok", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10905,9 +10432,7 @@
           }
         },
         "summary": "Tiktok Profiles",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -10950,10 +10475,7 @@
             "required": false,
             "schema": {
               "default": "default",
-              "enum": [
-                "default",
-                "all"
-              ],
+              "enum": ["default", "all"],
               "type": "string"
             }
           },
@@ -11000,10 +10522,7 @@
           }
         },
         "summary": "Tripadvisor Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11040,13 +10559,7 @@
             "required": false,
             "schema": {
               "default": "a",
-              "enum": [
-                "a",
-                "h",
-                "e",
-                "A",
-                "v"
-              ],
+              "enum": ["a", "h", "e", "A", "v"],
               "type": "string"
             }
           },
@@ -11102,9 +10615,7 @@
           }
         },
         "summary": "Tripadvisor Search",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11180,10 +10691,7 @@
           }
         },
         "summary": "Trustpilot",
-        "tags": [
-          "Trustpilot",
-          "Businesses & POI"
-        ],
+        "tags": ["Trustpilot", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11226,13 +10734,7 @@
             "required": false,
             "schema": {
               "default": "default",
-              "enum": [
-                "default",
-                "all",
-                "en",
-                "es",
-                "de"
-              ],
+              "enum": ["default", "all", "en", "es", "de"],
               "type": "string"
             }
           },
@@ -11243,9 +10745,7 @@
             "required": false,
             "schema": {
               "default": "",
-              "enum": [
-                "recency"
-              ],
+              "enum": ["recency"],
               "type": "string"
             }
           },
@@ -11295,10 +10795,7 @@
           }
         },
         "summary": "Trustpilot Reviews",
-        "tags": [
-          "Trustpilot",
-          "Reviews & Comments"
-        ],
+        "tags": ["Trustpilot", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11380,10 +10877,7 @@
           }
         },
         "summary": "Trustpilot Search",
-        "tags": [
-          "Trustpilot",
-          "Businesses & POI"
-        ],
+        "tags": ["Trustpilot", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11449,9 +10943,7 @@
           }
         },
         "summary": "Twitter Profiles",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11549,9 +11041,7 @@
           }
         },
         "summary": "Universal AI-Powered Scraper",
-        "tags": [
-          "Other Services"
-        ],
+        "tags": ["Other Services"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11591,14 +11081,7 @@
             "required": false,
             "schema": {
               "default": "relevancy",
-              "enum": [
-                "relevancy",
-                "helpful",
-                "submission-desc",
-                "submission-asc",
-                "rating-desc",
-                "rating-asc"
-              ],
+              "enum": ["relevancy", "helpful", "submission-desc", "submission-asc", "rating-desc", "rating-asc"],
               "type": "string"
             }
           },
@@ -11648,10 +11131,7 @@
           }
         },
         "summary": "Walmart Reviews",
-        "tags": [
-          "Others",
-          "Reviews & Comments"
-        ],
+        "tags": ["Others", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11686,9 +11166,7 @@
           }
         },
         "summary": "Failed Webhook Calls",
-        "tags": [
-          "Platform & Dashboard"
-        ],
+        "tags": ["Platform & Dashboard"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11764,9 +11242,7 @@
           }
         },
         "summary": "WhatsApp Checker",
-        "tags": [
-          "Phone Related"
-        ],
+        "tags": ["Phone Related"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11841,9 +11317,7 @@
           }
         },
         "summary": "Whitepages Addresses Scraper",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11918,10 +11392,7 @@
           }
         },
         "summary": "Phone Identity Finder (Whitepages)",
-        "tags": [
-          "Phone Related",
-          "Others"
-        ],
+        "tags": ["Phone Related", "Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -11996,10 +11467,7 @@
           }
         },
         "summary": "Yahoo Search",
-        "tags": [
-          "Others",
-          "Businesses & POI"
-        ],
+        "tags": ["Others", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12091,11 +11559,7 @@
           }
         },
         "summary": "Yellow Pages Search",
-        "tags": [
-          "YellowPages",
-          "Others",
-          "Businesses & POI"
-        ],
+        "tags": ["YellowPages", "Others", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12168,10 +11632,7 @@
           }
         },
         "summary": "Yelp Business",
-        "tags": [
-          "Yelp",
-          "Businesses & POI"
-        ],
+        "tags": ["Yelp", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12214,14 +11675,7 @@
             "required": false,
             "schema": {
               "default": "relevance_desc",
-              "enum": [
-                "relevance_desc",
-                "date_desc",
-                "date_asc",
-                "rating_desc",
-                "rating_asc",
-                "elites_desc"
-              ],
+              "enum": ["relevance_desc", "date_desc", "date_asc", "rating_desc", "rating_asc", "elites_desc"],
               "type": "string"
             }
           },
@@ -12271,10 +11725,7 @@
           }
         },
         "summary": "Yelp Reviews",
-        "tags": [
-          "Yelp",
-          "Reviews & Comments"
-        ],
+        "tags": ["Yelp", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12353,10 +11804,7 @@
           }
         },
         "summary": "Yelp Search",
-        "tags": [
-          "Others",
-          "Businesses & POI"
-        ],
+        "tags": ["Others", "Businesses & POI"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12432,9 +11880,7 @@
           }
         },
         "summary": "YouTube Channels",
-        "tags": [
-          "YouTube"
-        ],
+        "tags": ["YouTube"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12519,10 +11965,7 @@
           }
         },
         "summary": "YouTube Comments",
-        "tags": [
-          "YouTube",
-          "Reviews & Comments"
-        ],
+        "tags": ["YouTube", "Reviews & Comments"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12601,9 +12044,7 @@
           }
         },
         "summary": "YouTube Search",
-        "tags": [
-          "YouTube"
-        ],
+        "tags": ["YouTube"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12679,9 +12120,7 @@
           }
         },
         "summary": "YouTube Transcripts",
-        "tags": [
-          "YouTube"
-        ],
+        "tags": ["YouTube"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12773,9 +12212,7 @@
           }
         },
         "summary": "YouTube Videos",
-        "tags": [
-          "YouTube"
-        ],
+        "tags": ["YouTube"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12812,11 +12249,7 @@
             "required": false,
             "schema": {
               "default": "for_sale",
-              "enum": [
-                "for_sale",
-                "for_rent",
-                "sold"
-              ],
+              "enum": ["for_sale", "for_rent", "sold"],
               "type": "string"
             }
           },
@@ -12870,9 +12303,7 @@
           }
         },
         "summary": "Zillow Search",
-        "tags": [
-          "Others"
-        ],
+        "tags": ["Others"],
         "x-codeSamples": [
           {
             "lang": "cURL",
@@ -12927,10 +12358,7 @@
     },
     {
       "name": "System",
-      "tags": [
-        "Requests",
-        "Platform & Dashboard"
-      ]
+      "tags": ["Requests", "Platform & Dashboard"]
     }
   ]
 }

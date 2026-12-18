@@ -18,10 +18,7 @@ Keep the key in the environment (or pass `--api-key` to the CLI); it is not prin
 Create a validated client, then call a generated operation. Generated inputs are grouped by HTTP location (`path`, `query`, `headers`, and, for body operations, `body`):
 
 ```typescript
-import {
-  googleMapsSearchGet,
-  outscraperClientCreateResult,
-} from "@adaptive-ds/outscraper-client"
+import { googleMapsSearchGet, outscraperClientCreateResult } from "@adaptive-ds/outscraper-client"
 
 const clientResult = outscraperClientCreateResult({
   apiKey: process.env.OUTSCRAPER_API_KEY,
