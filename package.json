@@ -39,11 +39,12 @@
     "cli": "bun src/cli.ts",
     "openapi:snapshot": "bun scripts/openapi-snapshot.ts",
     "openapi:normalize": "bun scripts/openapi-normalize.ts",
-    "generate": "bun scripts/openapi-generate.ts && biome format --write src",
+    "generate": "bun scripts/openapi-generate.ts && bun fmt --no-script src",
     "release": "bash ./ops/release.sh",
     "update": "bun update",
-    "format": "biome format --write src scripts test package.json tsconfig.json tsconfig.lib.json biome.json",
-    "format:check": "biome format src scripts test package.json tsconfig.json tsconfig.lib.json biome.json",
+    "format": "bun fmt --no-script",
+    "format:check": "bun fmt --no-script --check",
+    "lint": "bun lint --no-script",
     "type-check": "bun --check",
     "check": "bun run format:check && bun run type-check && bun run test",
     "clean": "rm -rf ./dist",
@@ -55,15 +56,9 @@
   },
   "devDependencies": {
     "@adaptive-ds/result": "^0.6.0",
-    "@biomejs/biome": "^2.6.11",
     "@types/bun": "^1.4.4",
     "typescript": "^7.1.2",
     "valibot": "^1.5.0"
-  },
-  "prettier": {
-    "semi": false,
-    "printWidth": 120,
-    "trailingComma": "all"
   },
   "imports": {
     "#result": "@adaptive-ds/result"
